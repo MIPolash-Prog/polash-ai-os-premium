@@ -7,10 +7,20 @@ workspace.
 
 ## Interactive features
 
-- **About / Profile** — profile photo card (`assets/polash-avatar.jpg`; replace
-  with your real photo anytime), bio, quick facts and expertise tags
-- **Social Links** — clickable Facebook, YouTube, WhatsApp, GitHub, Instagram
-  and LinkedIn cards (edit the `href`s in `index.html` with real profiles)
+- **4 Journeys** — the whole site is divided into **Build · Learn · Earn ·
+  Grow**: the hero words are links, and a dedicated section presents all
+  four parts with sub-link chips to every area of the site
+- **About / Profile** — real profile photo (`assets/polash-photo.jpg`, taken
+  from the original `polash-ai-os` site), real bio, quick facts, roles
+  (Digital Marketer · SEO Specialist · Web Developer · VA · YouTube Creator
+  · Teacher) and expertise tags
+- **Social Links** — real profiles from the original site: Facebook,
+  YouTube (@MysticGlobeDocs-1), WhatsApp, GitHub, LinkedIn, Fiverr, Upwork
+  and Freelancer
+- **World Clocks** — live clocks for Dhaka, Kuwait, Qatar, Saudi Arabia,
+  Spain, Switzerland, China and New York (from the original site)
+- **Original stats** — 5+ years freelancing · 500+ projects delivered ·
+  13 YouTube channels · 500+ AI tools curated
 - **Reviews** — auto-playing testimonial slider with prev/next + dots, star
   picker, and an add-your-review form saved in the browser
 - **FAQ** — animated accordion answering common client questions

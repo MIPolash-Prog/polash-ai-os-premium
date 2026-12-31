@@ -15,7 +15,7 @@
 <meta property="og:description" content="AI-powered Personal Operating System: portfolio, AI tools hub, freelancing, teaching, YouTube and career dashboard.">
 <meta property="og:site_name" content="Polash AI OS">
 <meta property="og:url" content="https://mipolash-prog.github.io/polash-ai-os-premium/">
-<meta property="og:image" content="https://mipolash-prog.github.io/polash-ai-os-premium/assets/polash-avatar.jpg">
+<meta property="og:image" content="https://mipolash-prog.github.io/polash-ai-os-premium/assets/polash-photo.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Polash AI OS — Build • Learn • Earn • Grow">
 <script>
@@ -186,6 +186,29 @@
   .mile b{display:block}
   .mile p{color:var(--muted);font-size:.9rem}
 
+  /* 4 Journeys — Build / Learn / Earn / Grow */
+  .pillarlink{border-bottom:4px dashed transparent;transition:.25s;border-radius:6px}
+  .pillarlink:hover{border-bottom-color:currentColor;opacity:.85}
+  .pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .pillar{--pc:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;position:relative;overflow:hidden;transition:.25s}
+  .pillar:before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--pc),var(--accent2),var(--accent3))}
+  .pillar:hover{transform:translateY(-5px);border-color:var(--pc);box-shadow:var(--shadow)}
+  .p-learn{--pc:var(--accent2)} .p-earn{--pc:var(--accent3)} .p-grow{--pc:var(--ok)}
+  .pillar .pico{width:58px;height:58px;border-radius:18px;background:var(--soft);display:grid;place-items:center;font-size:27px;margin-bottom:16px}
+  .pillar h3{font-size:1.55rem;letter-spacing:-.02em}
+  .pillar h3 .bnw{color:var(--pc)}
+  .pillar .pdesc{color:var(--muted);font-size:.94rem;line-height:1.65;margin-top:6px}
+  .lchips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px}
+  .lchip{font-size:.82rem;font-weight:700;border:1px solid var(--line);background:var(--soft);border-radius:99px;padding:7px 13px;transition:.22s}
+  .lchip:hover{background:var(--pc);border-color:transparent;color:#fff;transform:translateY(-2px)}
+
+  /* World clocks */
+  .clocks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px}
+  .clockcard{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:13px 15px}
+  .clockcard .city{font-weight:700;font-size:.9rem}
+  .clockcard .time{font-size:1.22rem;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+  .clockcard .note{color:var(--muted);font-size:.78rem}
+
   /* About / Profile / Social */
   .aboutgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px;align-items:stretch}
   .profilecard{text-align:center}
@@ -199,7 +222,7 @@
   .socrow{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:18px}
   .socbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--soft);display:grid;place-items:center;font-size:19px;transition:.22s}
   .socbtn:hover{transform:translateY(-3px);border-color:var(--accent);background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff}
-  .socgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+  .socgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
   .scard{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;transition:.25s}
   .scard:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow)}
   .scard .ico{width:48px;height:48px;flex:none;border-radius:15px;background:var(--soft);display:grid;place-items:center;font-size:23px}
@@ -281,8 +304,9 @@
   .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
   .reveal.in{opacity:1;transform:none}
   @media(max-width:980px){
-    .hero-grid,.dashgrid,.contactgrid,.aboutgrid{grid-template-columns:1fr}
+    .hero-grid,.dashgrid,.contactgrid,.aboutgrid,.pillars{grid-template-columns:1fr}
     .socgrid{grid-template-columns:repeat(2,1fr)}
+    .clocks{grid-template-columns:repeat(2,1fr)}
     .tools,.cards3{grid-template-columns:repeat(2,1fr)}
     .nlinks{display:none}
     .burger{display:grid}
@@ -329,7 +353,7 @@
     <button class="iconbtn burger" id="burger" type="button" aria-label="Menu">☰</button>
   </div>
   <nav class="mmenu" id="mmenu" aria-label="Mobile">
-    <a href="#about" data-bn="আমার সম্পর্কে" data-en="About">About</a><a href="#tools">AI Tools</a><a href="#freelance">Freelancing</a><a href="#learn" data-bn="শিখুন" data-en="Learn">শিখুন</a><a href="#youtube">YouTube</a><a href="#reviews" data-bn="রিভিউ" data-en="Reviews">Reviews</a><a href="#faq" data-bn="সাধারণ প্রশ্ন" data-en="FAQ">FAQ</a><a href="#portfolio" data-bn="পোর্টফোলিও" data-en="Portfolio">পোর্টফোলিও</a><a href="#dashboard" data-bn="ড্যাশবোর্ড" data-en="Dashboard">ড্যাশবোর্ড</a><a href="#contact" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a>
+    <a href="#pillars" data-bn="৪ যাত্রা · Build·Learn·Earn·Grow" data-en="4 Journeys · Build·Learn·Earn·Grow">4 Journeys · Build·Learn·Earn·Grow</a><a href="#about" data-bn="আমার সম্পর্কে" data-en="About">About</a><a href="#tools">AI Tools</a><a href="#freelance">Freelancing</a><a href="#learn" data-bn="শিখুন" data-en="Learn">শিখুন</a><a href="#youtube">YouTube</a><a href="#reviews" data-bn="রিভিউ" data-en="Reviews">Reviews</a><a href="#faq" data-bn="সাধারণ প্রশ্ন" data-en="FAQ">FAQ</a><a href="#portfolio" data-bn="পোর্টফোলিও" data-en="Portfolio">পোর্টফোলিও</a><a href="#dashboard" data-bn="ড্যাশবোর্ড" data-en="Dashboard">ড্যাশবোর্ড</a><a href="#contact" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a>
   </nav>
 </header>
 
@@ -339,22 +363,23 @@
     <div class="wrap hero-grid">
       <div>
         <span class="eyebrow"><i></i><span data-bn="Monjurul Islam Polash-এর পার্সোনাল AI অপারেটিং সিস্টেম" data-en="The personal AI operating system of Monjurul Islam Polash">The personal AI operating system of Monjurul Islam Polash</span></span>
-        <h1><span class="w1" data-bn="বানান" data-en="Build">Build</span> • <span class="w2" data-bn="শিখুন" data-en="Learn">Learn</span> • <span class="w3" data-bn="আয় করুন" data-en="Earn">Earn</span> • <span class="grad" data-bn="বাড়ুন" data-en="Grow">Grow</span></h1>
+        <h1><a class="pillarlink" href="#tools" title="Build — AI Tools, Websites & Projects"><span class="w1" data-bn="বানান" data-en="Build">Build</span></a> • <a class="pillarlink" href="#learn" title="Learn — Courses, Teaching & YouTube"><span class="w2" data-bn="শিখুন" data-en="Learn">Learn</span></a> • <a class="pillarlink" href="#freelance" title="Earn — Freelancing & Services"><span class="w3" data-bn="আয় করুন" data-en="Earn">Earn</span></a> • <a class="pillarlink" href="#dashboard" title="Grow — Career Dashboard & Growth"><span class="grad" data-bn="বাড়ুন" data-en="Grow">Grow</span></a></h1>
+        <p style="color:var(--accent2);font-size:.85rem;font-weight:700;margin-top:12px"><span data-bn="👆 প্রতিটি শব্দে ক্লিক করুন — পুরো সাইট ৪টি যাত্রায় সাজানো" data-en="👆 Click any word — the whole site is arranged in 4 journeys">👆 Click any word — the whole site is arranged in 4 journeys</span></p>
         <p class="lead" data-bn="একটি প্রিমিয়াম ওয়ার্কস্পেসে পোর্টফোলিও, 500+ AI টুলস হাব, ফ্রিল্যান্সিং, টিচিং, লার্নিং, YouTube ইকোসিস্টেম আর ক্যারিয়ার ড্যাশবোর্ড — সবকিছু একসঙ্গে।" data-en="Portfolio, a 500+ AI tools hub, freelancing, teaching, learning, a YouTube ecosystem and a career dashboard — in one premium workspace.">Portfolio, a 500+ AI tools hub, freelancing, teaching, learning, a YouTube ecosystem and a career dashboard — in one premium workspace.</p>
         <div style="display:flex;gap:12px;flex-wrap:wrap">
           <a class="btn btn-p" href="#tools"><span data-bn="AI টুলস দেখুন →" data-en="Explore AI Tools →">Explore AI Tools →</span></a>
           <a class="btn btn-g" href="#dashboard"><span data-bn="আমার ড্যাশবোর্ড" data-en="View Dashboard">View Dashboard</span></a>
         </div>
         <div class="heroprofile">
-          <img src="assets/polash-avatar.jpg" alt="Monjurul Islam Polash" onerror="this.style.visibility='hidden'">
-          <div><b>Monjurul Islam Polash</b><span data-bn="AI ক্রিয়েটর · ফ্রিল্যান্সার · টিচার · YouTuber" data-en="AI Creator · Freelancer · Teacher · YouTuber">AI Creator · Freelancer · Teacher · YouTuber</span></div>
+          <img src="assets/polash-photo.jpg" alt="Monjurul Islam Polash" onerror="this.style.visibility='hidden'">
+          <div><b>Monjurul Islam Polash</b><span data-bn="ডিজিটাল মার্কেটার · SEO বিশেষজ্ঞ · ওয়েব ডেভেলপার · VA" data-en="Digital Marketer · SEO Specialist · Web Developer · VA">Digital Marketer · SEO Specialist · Web Developer · VA</span></div>
           <a class="btn btn-g" href="#about" style="padding:9px 18px;font-size:.87rem"><span data-bn="আমার সম্পর্কে →" data-en="About me →">About me →</span></a>
         </div>
         <div class="hstats">
-          <div><b><span class="count" data-to="500" data-decimals="0">0</span>+</b><span data-bn="AI টুলস" data-en="AI Tools">AI Tools</span></div>
-          <div><b><span class="count" data-to="120" data-decimals="0">0</span>+</b><span data-bn="প্রজেক্ট" data-en="Projects">Projects</span></div>
-          <div><b><span class="count" data-to="15" data-decimals="0">0</span>k</b><span data-bn="লার্নার্স" data-en="Learners">Learners</span></div>
-          <div><b><span class="count" data-to="4.9" data-decimals="1">0</span>★</b><span data-bn="রেটিং" data-en="Rating">Rating</span></div>
+          <div><b><span class="count" data-to="5" data-decimals="0">0</span>+</b><span data-bn="বছর ফ্রিল্যান্সিং" data-en="Years freelancing">Years freelancing</span></div>
+          <div><b><span class="count" data-to="500" data-decimals="0">0</span>+</b><span data-bn="প্রজেক্ট ডেলিভারি" data-en="Projects delivered">Projects delivered</span></div>
+          <div><b><span class="count" data-to="13" data-decimals="0">0</span></b><span data-bn="YouTube চ্যানেল" data-en="YouTube channels">YouTube channels</span></div>
+          <div><b><span class="count" data-to="500" data-decimals="0">0</span>+</b><span data-bn="AI টুলস কিউরেটেড" data-en="AI tools curated">AI tools curated</span></div>
         </div>
       </div>
 
@@ -366,8 +391,8 @@
         </div>
         <div class="kpis">
           <div class="kpi"><small data-bn="AI টুলস" data-en="AI Tools">AI Tools</small><b>500+</b></div>
-          <div class="kpi"><small data-bn="প্রজেক্ট" data-en="Projects">Projects</small><b>120+</b></div>
-          <div class="kpi"><small data-bn="আয়" data-en="Earnings">Earnings</small><b>$12.4k</b></div>
+          <div class="kpi"><small data-bn="প্রজেক্ট ডেলিভারি" data-en="Projects delivered">Projects delivered</small><b>500+</b></div>
+          <div class="kpi"><small data-bn="YouTube চ্যানেল" data-en="YouTube channels">YouTube channels</small><b>13</b></div>
         </div>
         <div class="bars" aria-hidden="true">
           <i style="height:38%;animation-delay:0s"></i><i style="height:58%;animation-delay:.07s"></i><i style="height:46%;animation-delay:.14s"></i><i style="height:72%;animation-delay:.21s"></i><i style="height:62%;animation-delay:.28s"></i><i style="height:88%;animation-delay:.35s"></i><i style="height:70%;animation-delay:.42s"></i><i style="height:96%;animation-delay:.49s"></i><i style="height:80%;animation-delay:.56s"></i><i style="height:90%;animation-delay:.63s"></i>
@@ -378,6 +403,79 @@
           <label class="mtask"><input type="checkbox"><span data-bn="ক্লায়েন্টের কাজ হস্তান্তর" data-en="Deliver client work">Deliver client work</span></label>
           <label class="mtask"><input type="checkbox"><span data-bn="আজকের ভিডিও আপলোড" data-en="Upload today's video">Upload today's video</span></label>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 JOURNEYS : BUILD / LEARN / EARN / GROW -->
+  <section id="pillars">
+    <div class="wrap">
+      <div class="shead reveal">
+        <p class="kick" data-bn="এক সাইট · চার যাত্রা" data-en="One Site · Four Journeys">One Site · Four Journeys</p>
+        <h2><span data-bn="পুরো ওয়েবসাইট," data-en="The whole website,">The whole website,</span> <span class="grad" data-bn="৪ ভাগে সাজানো।" data-en="in 4 journeys.">in 4 journeys.</span></h2>
+        <p class="lead" data-bn="Build, Learn, Earn, Grow — যেকোনো কার্ড বা ভেতরের লিংকে ক্লিক করলেই সরাসরি সেই অংশে পৌঁছে যাবেন।" data-en="Build, Learn, Earn, Grow — click any card or link inside to jump straight to that part.">Build, Learn, Earn, Grow — click any card or link inside to jump straight to that part.</p>
+      </div>
+
+      <div class="pillars">
+        <article class="pillar reveal" id="p-build">
+          <span class="pico">🛠️</span>
+          <h3><a href="#tools"><span class="bnw" data-bn="বানান" data-en="Build">Build</span></a></h3>
+          <p class="pdesc" data-bn="ওয়েবসাইট, অ্যাপ, টুলস ও অটোমেশন — আমরা বানাই।" data-en="Websites, apps, tools & automation — we build it.">Websites, apps, tools & automation — we build it.</p>
+          <div class="lchips">
+            <a class="lchip" href="#tools">🧰 AI Tools</a>
+            <a class="lchip" href="#portfolio">🖼️ Portfolio</a>
+            <a class="lchip" href="#freelance">🤖 Automation</a>
+            <a class="lchip" href="#freelance">💼 Services</a>
+            <a class="lchip" href="#dashboard">🗂️ Workspace</a>
+            <a class="lchip" href="#dashboard">⚡ Smart Studio</a>
+          </div>
+          <a class="btn btn-p" href="#tools"><span data-bn="Build শুরু করুন →" data-en="Explore Build →">Explore Build →</span></a>
+        </article>
+
+        <article class="pillar p-learn reveal" id="p-learn">
+          <span class="pico">📚</span>
+          <h3><a href="#learn"><span class="bnw" data-bn="শিখুন" data-en="Learn">Learn</span></a></h3>
+          <p class="pdesc" data-bn="কোর্স, টিচিং, নলেজ ভল্ট ও ফ্রি AI — শেখা চলুক প্রতিদিন।" data-en="Courses, teaching, knowledge vault & free AI — keep learning daily.">Courses, teaching, knowledge vault & free AI — keep learning daily.</p>
+          <div class="lchips">
+            <a class="lchip" href="#learn">📖 Courses</a>
+            <a class="lchip" href="#learn">🎓 Teaching</a>
+            <a class="lchip" href="#tools">📘 Knowledge Vault</a>
+            <a class="lchip" href="#tools">🆓 Free AI Hub</a>
+            <a class="lchip" href="#youtube">▶️ YouTube Hub</a>
+            <a class="lchip" href="#faq" data-bn="❓ FAQ" data-en="❓ FAQ">❓ FAQ</a>
+          </div>
+          <a class="btn btn-p" href="#learn"><span data-bn="শেখা শুরু করুন →" data-en="Start Learning →">Start Learning →</span></a>
+        </article>
+
+        <article class="pillar p-earn reveal" id="p-earn">
+          <span class="pico">💰</span>
+          <h3><a href="#freelance"><span class="bnw" data-bn="আয় করুন" data-en="Earn">Earn</span></a></h3>
+          <p class="pdesc" data-bn="ফ্রিল্যান্সিং, ক্লায়েন্ট, কোটেশন আর পেমেন্ট — দক্ষতা থেকে আয়।" data-en="Freelancing, clients, quotes & getting paid — turn skills into income.">Freelancing, clients, quotes & getting paid — turn skills into income.</p>
+          <div class="lchips">
+            <a class="lchip" href="#freelance">💼 Freelancing</a>
+            <a class="lchip" href="#freelance">💲 Pricing & Services</a>
+            <a class="lchip" href="#portfolio">🖼️ Portfolio</a>
+            <a class="lchip" href="#reviews" data-bn="⭐ রিভিউ" data-en="⭐ Reviews">⭐ Reviews</a>
+            <a class="lchip" href="#contact">🚀 Start a Project</a>
+            <a class="lchip" href="#social">📱 Social Profiles</a>
+          </div>
+          <a class="btn btn-p" href="#freelance"><span data-bn="আয় শুরু করুন →" data-en="Start Earning →">Start Earning →</span></a>
+        </article>
+
+        <article class="pillar p-grow reveal" id="p-grow">
+          <span class="pico">📈</span>
+          <h3><a href="#dashboard"><span class="bnw" data-bn="বাড়ুন" data-en="Grow">Grow</span></a></h3>
+          <p class="pdesc" data-bn="YouTube, SEO, কনটেন্ট ও ব্যবসার বৃদ্ধি — প্রতিদিন একটু করে এগিয়ে যাওয়া।" data-en="YouTube, SEO, content & business growth — moving forward a little every day.">YouTube, SEO, content & business growth — moving forward a little every day.</p>
+          <div class="lchips">
+            <a class="lchip" href="#youtube">▶️ YouTube Hub · 13</a>
+            <a class="lchip" href="#tools">🔍 SEO Tools</a>
+            <a class="lchip" href="#social">📱 Social Links</a>
+            <a class="lchip" href="#dashboard">📊 Dashboard</a>
+            <a class="lchip" href="#dashboard">🧭 World Clocks</a>
+            <a class="lchip" href="#about">👤 About</a>
+          </div>
+          <a class="btn btn-p" href="#dashboard"><span data-bn="বৃদ্ধি দেখুন →" data-en="Grow Now →">Grow Now →</span></a>
+        </article>
       </div>
     </div>
   </section>
@@ -395,24 +493,24 @@
         <div class="panel profilecard reveal">
           <div class="avatarwrap">
             <div class="avatarfallback">P✿</div>
-            <!-- ✏️ নিজের আসল ছবি ব্যবহার করতে: assets/polash-photo.jpg নামে ছবি রেখে নিচের src পরিবর্তন করুন -->
-            <img src="assets/polash-avatar.jpg" alt="Monjurul Islam Polash" onerror="this.remove()">
+            <!-- ✏️ আসল ছবি (পুরনো polash-ai-os সাইট থেকে নেওয়া): assets/polash-photo.jpg -->
+            <img src="assets/polash-photo.jpg" alt="Monjurul Islam Polash" onerror="this.remove()">
             <span class="online" title="Online"></span>
           </div>
           <h3>Monjurul Islam Polash</h3>
-          <p style="color:var(--muted);font-size:.92rem" data-bn="AI ক্রিয়েটর · ফ্রিল্যান্সার · টিচার · YouTuber" data-en="AI Creator · Freelancer · Teacher · YouTuber">AI Creator · Freelancer · Teacher · YouTuber</p>
+          <p style="color:var(--muted);font-size:.92rem" data-bn="ডিজিটাল মার্কেটার · SEO বিশেষজ্ঞ · ওয়েব ডেভেলপার · VA" data-en="Digital Marketer · SEO Specialist · Web Developer · VA">Digital Marketer · SEO Specialist · Web Developer · VA</p>
           <div class="pchips">
             <span class="pchip">📍 Dhaka, Bangladesh</span>
             <span class="pchip" data-bn="🟢 প্রজেক্টের জন্য খোলা" data-en="🟢 Open for projects">🟢 Open for projects</span>
           </div>
           <!-- ✏️ সোশ্যাল লিংক: নিচের href-গুলোতে আপনার আসল প্রোফাইলের লিংক বসান -->
           <div class="socrow">
-            <a class="socbtn" href="https://www.facebook.com/search/top?q=Monjurul%20Islam%20Polash" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
-            <a class="socbtn" href="https://www.youtube.com/results?search_query=Monjurul+Islam+Polash+AI" target="_blank" rel="noopener" aria-label="YouTube">▶️</a>
-            <a class="socbtn" href="https://www.whatsapp.com/" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+            <a class="socbtn" href="https://web.facebook.com/monjurulislam.polash" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+            <a class="socbtn" href="https://www.youtube.com/@MysticGlobeDocs-1" target="_blank" rel="noopener" aria-label="YouTube">▶️</a>
+            <a class="socbtn" href="https://wa.me/8801723328481" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
             <a class="socbtn" href="https://github.com/MIPolash-Prog" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
-            <a class="socbtn" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
-            <a class="socbtn" href="https://www.linkedin.com/search/results/all/?keywords=Monjurul%20Islam%20Polash" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+            <a class="socbtn" href="https://www.linkedin.com/in/monjurul-islam-p-417782147" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+            <a class="socbtn" href="https://www.fiverr.com/website1_1" target="_blank" rel="noopener" aria-label="Fiverr">🎯</a>
           </div>
           <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px">
             <a class="btn btn-p" href="#contact" style="padding:11px 22px;font-size:.9rem"><span data-bn="কাজ দিন →" data-en="Hire me →">Hire me →</span></a>
@@ -422,29 +520,31 @@
 
         <div class="panel reveal">
           <h3 data-bn="আমার সম্পর্কে" data-en="About me">About me</h3>
-          <p style="color:var(--muted);line-height:1.75;margin-top:10px" data-bn="আমি Monjurul Islam Polash — বাংলাদেশ থেকে কাজ করা একজন AI ক্রিয়েটর, ফ্রিল্যান্সার ও টিচার। 2023 সাল থেকে আমি ক্লায়েন্টদের ওয়েবসাইট, AI অটোমেশন আর ভিডিও কনটেন্ট তৈরি করে দিচ্ছি, আর হাজার হাজার লার্নারকে বাংলা ও English-এ AI শিখতে সাহায্য করছি।" data-en="I am Monjurul Islam Polash — an AI creator, freelancer and teacher working from Bangladesh. Since 2023 I have been building websites, AI automations and video content for clients, and helping thousands of learners master AI in Bangla and English.">I am Monjurul Islam Polash — an AI creator, freelancer and teacher working from Bangladesh. Since 2023 I have been building websites, AI automations and video content for clients, and helping thousands of learners master AI in Bangla and English.</p>
+          <p style="color:var(--muted);line-height:1.75;margin-top:10px" data-bn="আমি Monjurul Islam Polash, ঢাকার একজন ফ্রিল্যান্সার। পাঁচ বছরেরও বেশি সময় ধরে আমি ব্যবসাগুলোকে মার্কেটিং, সার্চ অপটিমাইজেশন, ওয়েবসাইট আর দৈনন্দিন সাপোর্ট দিয়ে অনলাইনে বড় হতে সাহায্য করছি। আমার লক্ষ্য সহজ: ক্লায়েন্ট যা চেয়েছেন, তার চেয়েও ভালো ফল পৌঁছে দেওয়া। আমি YouTube চ্যানেলের একটি নেটওয়ার্কও চালাই এবং পড়াই, তাই কাজগুলো সহজ ভাষায় বুঝিয়ে বলতে পারি।" data-en="I am Monjurul Islam Polash, a freelancer in Dhaka. For more than five years I have helped businesses grow online with marketing, search optimization, websites and day-to-day admin support. My goal is simple: deliver results that go beyond what the client asked for. I also run a network of YouTube channels and I teach, so I explain my work in plain words.">I am Monjurul Islam Polash, a freelancer in Dhaka. For more than five years I have helped businesses grow online with marketing, search optimization, websites and day-to-day admin support. My goal is simple: deliver results that go beyond what the client asked for. I also run a network of YouTube channels and I teach, so I explain my work in plain words.</p>
           <p style="color:var(--muted);line-height:1.75;margin-top:12px" data-bn="আমার লক্ষ্য সহজ: প্রযুক্তিকে সবার জন্য সহজ করা — যেন ছোট ব্যবসা, শিক্ষার্থী আর ক্রিয়েটর, সবাই AI-এর সুবিধা নিতে পারে। Polash AI OS হলো সেই যাত্রার একটিই ঠিকানা।" data-en="My goal is simple: make technology easy for everyone — so small businesses, students and creators can all benefit from AI. Polash AI OS is the single home of that journey.">My goal is simple: make technology easy for everyone — so small businesses, students and creators can all benefit from AI. Polash AI OS is the single home of that journey.</p>
           <ul class="factlist">
             <li><span class="dotok"></span><span><b data-bn="নাম:" data-en="Name:">Name:</b> Monjurul Islam Polash</span></li>
             <li><span class="dotok"></span><span data-bn="📍 অবস্থান: Dhaka, Bangladesh" data-en="📍 Location: Dhaka, Bangladesh">📍 Location: Dhaka, Bangladesh</span></li>
-            <li><span class="dotok"></span><span data-bn="💼 ফ্রিল্যান্সিং শুরু: 2023" data-en="💼 Freelancing since: 2023">💼 Freelancing since: 2023</span></li>
+            <li><span class="dotok"></span><span data-bn="💼 ফ্রিল্যান্সিং অভিজ্ঞতা: 5+ বছর" data-en="💼 Freelancing experience: 5+ years">💼 Freelancing experience: 5+ years</span></li>
             <li><span class="dotok"></span><span data-bn="🗣️ ভাষা: বাংলা · English" data-en="🗣️ Languages: Bangla · English">🗣️ Languages: Bangla · English</span></li>
             <li><span class="dotok"></span><span data-bn="🟢 অবস্থা: নতুন প্রজেক্টের জন্য খোলা" data-en="🟢 Status: Open for new projects">🟢 Status: Open for new projects</span></li>
           </ul>
           <div class="tags">
-            <span class="tag">AI Tools</span><span class="tag" data-bn="ওয়েব ডিজাইন" data-en="Web Design">Web Design</span><span class="tag" data-bn="ভিডিও এডিটিং" data-en="Video Editing">Video Editing</span><span class="tag" data-bn="টিচিং" data-en="Teaching">Teaching</span><span class="tag" data-bn="অটোমেশন" data-en="Automation">Automation</span>
+            <span class="tag" data-bn="ডিজিটাল মার্কেটিং" data-en="Digital Marketing">Digital Marketing</span><span class="tag">SEO</span><span class="tag" data-bn="ওয়েব ডেভেলপমেন্ট" data-en="Web Development">Web Development</span><span class="tag" data-bn="ভার্চুয়াল অ্যাসিস্ট্যান্ট" data-en="Virtual Assistance">Virtual Assistance</span><span class="tag">YouTube Creator</span><span class="tag" data-bn="টিচিং" data-en="Teaching">Teaching</span>
           </div>
         </div>
       </div>
 
       <!-- SOCIAL LINKS -->
       <div class="socgrid reveal" id="social">
-        <a class="scard" href="https://www.facebook.com/search/top?q=Monjurul%20Islam%20Polash" target="_blank" rel="noopener"><span class="ico">📘</span><span><b>Facebook</b><span>Monjurul Islam Polash</span></span><span class="go">→</span></a>
-        <a class="scard" href="https://www.youtube.com/results?search_query=Monjurul+Islam+Polash+AI" target="_blank" rel="noopener"><span class="ico">▶️</span><span><b>YouTube</b><span>Polash AI OS</span></span><span class="go">→</span></a>
-        <a class="scard" href="https://www.whatsapp.com/" target="_blank" rel="noopener"><span class="ico">💬</span><span><b>WhatsApp</b><span data-bn="দ্রুত রিপ্লাই পেতে" data-en="Fast reply">Fast reply</span></span><span class="go">→</span></a>
+        <a class="scard" href="https://web.facebook.com/monjurulislam.polash" target="_blank" rel="noopener"><span class="ico">📘</span><span><b>Facebook</b><span>monjurulislam.polash</span></span><span class="go">→</span></a>
+        <a class="scard" href="https://www.youtube.com/@MysticGlobeDocs-1" target="_blank" rel="noopener"><span class="ico">▶️</span><span><b>YouTube</b><span>@MysticGlobeDocs-1</span></span><span class="go">→</span></a>
+        <a class="scard" href="https://wa.me/8801723328481" target="_blank" rel="noopener"><span class="ico">💬</span><span><b>WhatsApp</b><span data-bn="দ্রুত রিপ্লাই পেতে" data-en="Fast reply">Fast reply</span></span><span class="go">→</span></a>
         <a class="scard" href="https://github.com/MIPolash-Prog" target="_blank" rel="noopener"><span class="ico">🐙</span><span><b>GitHub</b><span>MIPolash-Prog</span></span><span class="go">→</span></a>
-        <a class="scard" href="https://www.instagram.com/" target="_blank" rel="noopener"><span class="ico">📸</span><span><b>Instagram</b><span>Polash AI OS</span></span><span class="go">→</span></a>
-        <a class="scard" href="https://www.linkedin.com/search/results/all/?keywords=Monjurul%20Islam%20Polash" target="_blank" rel="noopener"><span class="ico">💼</span><span><b>LinkedIn</b><span>Monjurul Islam Polash</span></span><span class="go">→</span></a>
+        <a class="scard" href="https://www.linkedin.com/in/monjurul-islam-p-417782147" target="_blank" rel="noopener"><span class="ico">💼</span><span><b>LinkedIn</b><span>Monjurul Islam Polash</span></span><span class="go">→</span></a>
+        <a class="scard" href="https://www.fiverr.com/website1_1" target="_blank" rel="noopener"><span class="ico">🎯</span><span><b>Fiverr</b><span>website1_1</span></span><span class="go">→</span></a>
+        <a class="scard" href="https://www.upwork.com/freelancers/~01e2a611d178fd578d" target="_blank" rel="noopener"><span class="ico">🧑‍💻</span><span><b>Upwork</b><span>Monjurul Islam Polash</span></span><span class="go">→</span></a>
+        <a class="scard" href="https://www.freelancer.com/hireme/MIPolash" target="_blank" rel="noopener"><span class="ico">🚀</span><span><b>Freelancer</b><span>hireme/MIPolash</span></span><span class="go">→</span></a>
       </div>
     </div>
   </section>
@@ -573,12 +673,15 @@
       <div class="shead reveal">
         <p class="kick">YouTube Ecosystem</p>
         <h2><span data-bn="ভিডিওতে" data-en="Learn on">Learn on</span> <span class="grad">YouTube</span></h2>
-        <p class="lead" data-bn="বাংলা ও English-এ AI শেখার ভিডিওগুলো — ক্লিক করলেই YouTube-এ খুলবে।" data-en="Videos for learning AI in বাংলা and English — click to open on YouTube.">Videos for learning AI in বাংলা and English — click to open on YouTube.</p>
+        <p class="lead" data-bn="১৩ চ্যানেলের YouTube ইকোসিস্টেম — বাংলা ও English-এ AI শেখার ভিডিও, ক্লিক করলেই YouTube-এ খুলবে।" data-en="A 13-channel YouTube ecosystem — videos for learning AI in Bangla and English, click to open on YouTube.">A 13-channel YouTube ecosystem — videos for learning AI in Bangla and English, click to open on YouTube.</p>
       </div>
       <div class="cards3">
         <a class="pcard reveal" href="https://www.youtube.com/results?search_query=learn+ai+in+bangla" target="_blank" rel="noopener"><div class="ytthumb yt1"><span class="play">▶</span></div><h3 data-bn="বাংলায় AI কোর্স" data-en="AI Course in Bangla">AI Course in Bangla</h3><p data-bn="শূন্য থেকে শুরু করে পুরো সিরিজ — বাংলায়।" data-en="A full series from zero — in Bangla.">A full series from zero — in Bangla.</p></a>
         <a class="pcard reveal" href="https://www.youtube.com/results?search_query=chatgpt+tutorial+beginners+2026" target="_blank" rel="noopener"><div class="ytthumb yt2"><span class="play">▶</span></div><h3 data-bn="ChatGPT টিউটোরিয়াল" data-en="ChatGPT Tutorial">ChatGPT Tutorial</h3><p data-bn="নতুনদের জন্য ধাপে ধাপে পূর্ণ গাইড।" data-en="A complete step-by-step guide for beginners.">A complete step-by-step guide for beginners.</p></a>
         <a class="pcard reveal" href="https://www.youtube.com/results?search_query=best+ai+tools+everyday+work" target="_blank" rel="noopener"><div class="ytthumb yt3"><span class="play">▶</span></div><h3 data-bn="প্রতিদিনের AI টুল" data-en="Everyday AI Tools">Everyday AI Tools</h3><p data-bn="কাজে আসলেই লাগবে এমন টুলগুলোর ব্যবহার।" data-en="Tools you'll actually use, in real workflows.">Tools you'll actually use, in real workflows.</p></a>
+      </div>
+      <div style="text-align:center;margin-top:26px" class="reveal">
+        <a class="btn btn-g" href="https://www.youtube.com/@MysticGlobeDocs-1" target="_blank" rel="noopener"><span data-bn="▶️ আমার YouTube চ্যানেল খুলুন →" data-en="▶️ Open my YouTube channel →">▶️ Open my YouTube channel →</span></a>
       </div>
     </div>
   </section>
@@ -679,9 +782,15 @@
       </div>
 
       <div class="panel reveal" style="margin-top:18px">
+        <h3>🌍 <span data-bn="বিশ্ব ঘড়ি" data-en="World Clocks">World Clocks</span></h3>
+        <p class="sub2" data-bn="ঢাকা ও আপনার মার্কেটের সময় — এখনই, লাইভ।" data-en="Dhaka and your markets, right now — live.">Dhaka and your markets, right now — live.</p>
+        <div class="clocks" id="worldClocks"></div>
+      </div>
+
+      <div class="panel reveal" style="margin-top:18px">
         <h3 data-bn="ক্যারিয়ার যাত্রা" data-en="Career Journey">Career Journey</h3>
         <div class="timeline">
-          <div class="mile"><span class="yr">2023</span><div><b data-bn="ফ্রিল্যান্সিংয়ের শুরু" data-en="The freelancing start">The freelancing start</b><p data-bn="প্রথম ক্লায়েন্ট, প্রথম ডেলিভারি — যাত্রা শুরু।" data-en="First client, first delivery — the journey begins.">First client, first delivery — the journey begins.</p></div></div>
+          <div class="mile"><span class="yr">2021</span><div><b data-bn="ফ্রিল্যান্সিংয়ের শুরু" data-en="The freelancing start">The freelancing start</b><p data-bn="প্রথম ক্লায়েন্ট, প্রথম ডেলিভারি — যাত্রা শুরু।" data-en="First client, first delivery — the journey begins.">First client, first delivery — the journey begins.</p></div></div>
           <div class="mile"><span class="yr">2024</span><div><b data-bn="100+ প্রজেক্ট সম্পন্ন" data-en="100+ projects delivered">100+ projects delivered</b><p data-bn="ওয়েব, ভিডিও আর AI অটোমেশনে দক্ষতা গভীর হলো।" data-en="Depth grew across web, video and AI automation.">Depth grew across web, video and AI automation.</p></div></div>
           <div class="mile"><span class="yr">2025</span><div><b data-bn="টিচিং ও YouTube চ্যানেল" data-en="Teaching & YouTube channel">Teaching & YouTube channel</b><p data-bn="হাজার হাজার লার্নারকে বাংলা ও English-এ শেখানো শুরু।" data-en="Began teaching thousands of learners in Bangla and English.">Began teaching thousands of learners in Bangla and English.</p></div></div>
           <div class="mile"><span class="yr">2026</span><div><b>Polash AI OS</b><p data-bn="500+ AI টুলসের হাবসহ পূর্ণাঙ্গ পার্সোনাল OS লঞ্চ।" data-en="Full personal OS launched with a 500+ AI tools hub.">Full personal OS launched with a 500+ AI tools hub.</p></div></div>
@@ -719,9 +828,9 @@
       <div class="contactgrid">
         <div class="reveal">
           <div class="info-row"><span class="ico">👤</span><div><b>Monjurul Islam Polash</b><span data-bn="প্রতিষ্ঠাতা · Polash AI OS · বাংলাদেশ" data-en="Founder · Polash AI OS · Bangladesh">Founder · Polash AI OS · Bangladesh</span></div></div>
-          <div class="info-row"><span class="ico">💬</span><div><b>WhatsApp</b><span data-bn="দ্রুত উত্তরের জন্য সবচেয়ে ভালো উপায়" data-en="Fastest way to reach me">Fastest way to reach me</span></div></div>
-          <div class="info-row"><span class="ico">▶️</span><div><b>YouTube</b><span data-bn="বাংলা ও English-এ AI টিউটোরিয়াল" data-en="AI tutorials in Bangla & English">AI tutorials in Bangla & English</span></div></div>
-          <a class="info-row" href="https://www.whatsapp.com/" target="_blank" rel="noopener"><span class="ico">🟢</span><div><b data-bn="WhatsApp এ কথা বলুন" data-en="Chat on WhatsApp">Chat on WhatsApp</b><span>whatsapp.com</span></div></a>
+          <a class="info-row" href="https://wa.me/8801723328481" target="_blank" rel="noopener"><span class="ico">💬</span><div><b>WhatsApp</b><span data-bn="দ্রুত উত্তরের জন্য সবচেয়ে ভালো উপায়" data-en="Fastest way to reach me">Fastest way to reach me</span></div></a>
+          <a class="info-row" href="https://www.youtube.com/@MysticGlobeDocs-1" target="_blank" rel="noopener"><span class="ico">▶️</span><div><b>YouTube</b><span data-bn="বাংলা ও English-এ AI টিউটোরিয়াল" data-en="AI tutorials in Bangla & English">AI tutorials in Bangla & English</span></div></a>
+          <a class="info-row" href="https://wa.me/8801723328481" target="_blank" rel="noopener"><span class="ico">🟢</span><div><b data-bn="WhatsApp এ কথা বলুন" data-en="Chat on WhatsApp">Chat on WhatsApp</b><span>wa.me/8801723328481</span></div></a>
         </div>
         <form class="panel reveal" id="contactForm" novalidate>
           <div class="field"><label for="cName" data-bn="আপনার নাম" data-en="Your name">Your name</label><input id="cName" type="text" data-bn-ph="আপনার নাম লিখুন" data-en-ph="Enter your name" placeholder="Enter your name"></div>
@@ -749,10 +858,11 @@
     <div class="footgrid">
       <a class="logo" href="#home"><span class="mark">✿</span><span>Polash AI OS<small>Build · Learn · Earn · Grow</small></span></a>
       <nav class="flinks" aria-label="Footer">
-        <a href="#about" data-bn="আমার সম্পর্কে" data-en="About">About</a><a href="#tools">AI Tools</a><a href="#freelance">Freelancing</a><a href="#learn" data-bn="শিখুন" data-en="Learn">শিখুন</a><a href="#youtube">YouTube</a><a href="#reviews" data-bn="রিভিউ" data-en="Reviews">Reviews</a><a href="#faq">FAQ</a><a href="#portfolio" data-bn="পোর্টফোলিও" data-en="Portfolio">পোর্টফোলিও</a><a href="#dashboard" data-bn="ড্যাশবোর্ড" data-en="Dashboard">ড্যাশবোর্ড</a><a href="#contact" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a>
+        <a href="#pillars" data-bn="৪ যাত্রা" data-en="4 Journeys">4 Journeys</a><a href="#about" data-bn="আমার সম্পর্কে" data-en="About">About</a><a href="#tools">AI Tools</a><a href="#freelance">Freelancing</a><a href="#learn" data-bn="শিখুন" data-en="Learn">শিখুন</a><a href="#youtube">YouTube</a><a href="#reviews" data-bn="রিভিউ" data-en="Reviews">Reviews</a><a href="#faq">FAQ</a><a href="#portfolio" data-bn="পোর্টফোলিও" data-en="Portfolio">পোর্টফোলিও</a><a href="#dashboard" data-bn="ড্যাশবোর্ড" data-en="Dashboard">ড্যাশবোর্ড</a><a href="#contact" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a>
       </nav>
     </div>
-    <p style="color:var(--muted);font-size:.85rem;margin-top:22px">© 2026 <span data-bn="Monjurul Islam Polash · Polash AI OS — যত্নে তৈরি" data-en="Monjurul Islam Polash · Polash AI OS — Made with care">Monjurul Islam Polash · Polash AI OS — Made with care</span></p>
+    <p style="font-size:.88rem;margin-top:20px"><a href="https://mipolash-prog.github.io/polash-ai-os/" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700"><span data-bn="↗ পুরনো Polash AI OS সাইটও দেখুন" data-en="↗ Also visit the original Polash AI OS site">↗ Also visit the original Polash AI OS site</span></a></p>
+    <p style="color:var(--muted);font-size:.85rem;margin-top:10px">© 2026 <span data-bn="Monjurul Islam Polash · Polash AI OS — যত্নে তৈরি" data-en="Monjurul Islam Polash · Polash AI OS — Made with care">Monjurul Islam Polash · Polash AI OS — Made with care</span></p>
   </div>
   <div class="mega" aria-hidden="true">POLASH</div>
 </footer>
@@ -1049,6 +1159,44 @@
     });
   }, { threshold: 0.4 });
   document.querySelectorAll('.bar i[data-progress]').forEach(function(el){ barIO.observe(el); });
+
+  /* ---------- World clocks (from the original Polash AI OS) ---------- */
+  (function(){
+    var box = document.getElementById('worldClocks');
+    if (!box) return;
+    var CITIES = [
+      { city:'🇧🇩 Dhaka',      note:'Home base · GMT+6',       tz:'Asia/Dhaka' },
+      { city:'🇰🇼 Kuwait',     note:'3h behind Dhaka',         tz:'Asia/Kuwait' },
+      { city:'🇶🇦 Qatar',      note:'3h behind Dhaka',         tz:'Asia/Qatar' },
+      { city:'🇸🇦 Saudi Arabia', note:'3h behind Dhaka',       tz:'Asia/Riyadh' },
+      { city:'🇪🇸 Spain',      note:'5h behind Dhaka',         tz:'Europe/Madrid' },
+      { city:'🇨🇭 Switzerland', note:'5h behind Dhaka',        tz:'Europe/Zurich' },
+      { city:'🇨🇳 China',      note:'2h ahead of Dhaka',       tz:'Asia/Shanghai' },
+      { city:'🇺🇸 New York',   note:'10–11h behind Dhaka',     tz:'America/New_York' }
+    ];
+    var timeEls = [];
+    CITIES.forEach(function(c){
+      var card = document.createElement('div'); card.className = 'clockcard';
+      var cityEl = document.createElement('div'); cityEl.className = 'city'; cityEl.textContent = c.city;
+      var timeEl = document.createElement('div'); timeEl.className = 'time'; timeEl.textContent = '--:--:--';
+      var noteEl = document.createElement('div'); noteEl.className = 'note'; noteEl.textContent = c.note;
+      card.appendChild(cityEl); card.appendChild(timeEl); card.appendChild(noteEl);
+      box.appendChild(card);
+      timeEls.push({ el: timeEl, tz: c.tz });
+    });
+    function tickClocks(){
+      var now = new Date();
+      timeEls.forEach(function(t){
+        try {
+          t.el.textContent = new Intl.DateTimeFormat('en-GB', { hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false, timeZone: t.tz }).format(now);
+        } catch(e) {
+          t.el.textContent = now.toLocaleTimeString();
+        }
+      });
+    }
+    tickClocks();
+    setInterval(tickClocks, 1000);
+  })();
 
   /* ---------- FAQ accordion ---------- */
   document.querySelectorAll('.faqitem .qbtn').forEach(function(btn){
