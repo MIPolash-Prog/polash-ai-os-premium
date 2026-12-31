@@ -7,6 +7,13 @@ workspace.
 
 ## Interactive features
 
+- **About / Profile** — profile photo card (`assets/polash-avatar.jpg`; replace
+  with your real photo anytime), bio, quick facts and expertise tags
+- **Social Links** — clickable Facebook, YouTube, WhatsApp, GitHub, Instagram
+  and LinkedIn cards (edit the `href`s in `index.html` with real profiles)
+- **Reviews** — auto-playing testimonial slider with prev/next + dots, star
+  picker, and an add-your-review form saved in the browser
+- **FAQ** — animated accordion answering common client questions
 - **AI Tools Hub** — live search + category filters, click any tool for details
 - **Hero & Career Dashboards** — animated counters, animated chart bars,
   clickable task checklists with live progress
