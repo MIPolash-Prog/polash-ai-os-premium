@@ -24,7 +24,11 @@ workspace.
 - **Reviews** — auto-playing testimonial slider with prev/next + dots, star
   picker, and an add-your-review form saved in the browser
 - **FAQ** — animated accordion answering common client questions
-- **AI Tools Hub** — live search + category filters, click any tool for details
+- **AI Tools Hub** — the full 600+ tools library imported from the original
+  Polash AI OS site (625 tools incl. 18 featured picks): live search across
+  names/tags/websites, category filters (Chat · Image · Video · Code · Learn ·
+  Productivity), paginated “Load more”, a live total counter, and every tool
+  opens its official website from the details modal
 - **Hero & Career Dashboards** — animated counters, animated chart bars,
   clickable task checklists with live progress
 - **Focus Timer** — 25-minute sessions with start/pause/reset
